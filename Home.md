@@ -1,0 +1,4 @@
+Welcome to the AccessibleResponsiveProject wiki!
+Why a website must be accessible and responsive.
+
+In today's world of technology, everything is on the internet and everyone has an equal platform to gain all the knowledge or put out the knowledge that they already have. But, this is halted for some people when they have some disabilities or limitations which prevent them from using this platform to it;s full potential. In order to make it an equal platform, the websites and applications should be accessible so that people with disabilities can make full use of it and should be responsive so that people with device limitations do not face any difficulties too.
